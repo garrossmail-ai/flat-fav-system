@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T15:21:14.414652",
+  "last_updated": "2026-12-03T10:54:45.849890",
   "races": [
     {
       "course": "Chester",
@@ -23424,6 +23424,42 @@
       "odds": 2.0,
       "url": "https://www.attheraces.com/racecard/Newmarket/10-October-2026/1540",
       "id": "newmarket_10-october-2026_1540",
+      "qualified": false,
+      "filter_fail": [
+        "25 runners"
+      ],
+      "result": "pending",
+      "winner": null
+    },
+    {
+      "course": "Leicester",
+      "date": "03-December-2026",
+      "time": "13:24",
+      "race_name": "",
+      "going": "HG",
+      "runners": 23,
+      "favourite": "",
+      "odds": 1.25,
+      "url": "https://www.attheraces.com/racecard/Leicester/03-December-2026/1324",
+      "id": "leicester_03-december-2026_1324",
+      "qualified": false,
+      "filter_fail": [
+        "23 runners"
+      ],
+      "result": "pending",
+      "winner": null
+    },
+    {
+      "course": "Southwell",
+      "date": "03-December-2026",
+      "time": "16:30",
+      "race_name": "",
+      "going": "HG",
+      "runners": 25,
+      "favourite": "",
+      "odds": 1.2,
+      "url": "https://www.attheraces.com/racecard/Southwell/03-December-2026/1630",
+      "id": "southwell_03-december-2026_1630",
       "qualified": false,
       "filter_fail": [
         "25 runners"
