@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T07:47:26.453182",
+  "last_updated": "2026-12-14T00:25:52.284537",
   "races": [
     {
       "course": "Chester",
@@ -23460,6 +23460,24 @@
       "odds": 1.2,
       "url": "https://www.attheraces.com/racecard/Southwell/03-December-2026/1630",
       "id": "southwell_03-december-2026_1630",
+      "qualified": false,
+      "filter_fail": [
+        "25 runners"
+      ],
+      "result": "pending",
+      "winner": null
+    },
+    {
+      "course": "Wolverhampton",
+      "date": "14-December-2026",
+      "time": "18:30",
+      "race_name": "",
+      "going": "HG",
+      "runners": 25,
+      "favourite": "",
+      "odds": 1.2,
+      "url": "https://www.attheraces.com/racecard/Wolverhampton/14-December-2026/1830",
+      "id": "wolverhampton_14-december-2026_1830",
       "qualified": false,
       "filter_fail": [
         "25 runners"
