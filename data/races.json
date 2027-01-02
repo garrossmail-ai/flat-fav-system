@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T17:02:31.241863",
+  "last_updated": "2027-01-02T00:22:54.391872",
   "races": [
     {
       "course": "Chester",
@@ -23535,6 +23535,24 @@
       "qualified": false,
       "filter_fail": [
         "24 runners"
+      ],
+      "result": "pending",
+      "winner": null
+    },
+    {
+      "course": "Lingfield",
+      "date": "02-January-2027",
+      "time": "13:05",
+      "race_name": "",
+      "going": "HG",
+      "runners": 19,
+      "favourite": "",
+      "odds": 1.25,
+      "url": "https://www.attheraces.com/racecard/Lingfield/02-January-2027/1305",
+      "id": "lingfield_02-january-2027_1305",
+      "qualified": false,
+      "filter_fail": [
+        "19 runners"
       ],
       "result": "pending",
       "winner": null
